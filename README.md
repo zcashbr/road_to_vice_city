@@ -50,3 +50,6 @@ For any inquiries, DM @LiveZEC or @ZcashBrazil on X.com.
 
 *This promotion is in no way sponsored, endorsed, administered by, or associated with Rockstar Games, Take-Two Interactive, X Corp., Sony, Microsoft, Netflix, or any of their affiliates. All game titles and trademarks are the property of their respective owners.*
 </details>
+## License
+
+The scripts and documents in this repository are released under the [MIT license](LICENSE).
